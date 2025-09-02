@@ -1,0 +1,33 @@
+    1* 
+    2  ls -l /home/yamid/personal/datos.txt
+    3  ls -l
+    4  ls -l /home
+    5  clear
+    6  sudo mkdir -p /root/copia_usuarios
+    7  sudo tar  -czf  /root/copia_usuarios/veronica.tar.gz -C /home veronica
+    8  sudo tar  -czf  /root/copia_usuarios/fabian.tar.gz -C /home fabian
+    9  sudo tar  -czf  /root/copia_usuarios/javier.tar.gz -C /home javier
+   10  sudo tar  -czf  /root/copia_usuarios/santoyo.tar.gz -C /home santoyo
+   11  sudo tar  -czf  /root/copia_usuarios/yamid.tar.gz -C /home yamid
+   12  sudo mov /root/copia_usuarios/*.tar.gz /root/
+   13  sudo mv /root/copia_usuarios/*.tar.gz /root/
+   14  ls -la /root/*tar.gz
+   15  sudo tar -tzf /root/yamid.tar.gz | head -10
+   16  sudo tar -tzf /root/yamid.tar.gz 
+   17  clear
+   18  sudo dnf update -y
+   19  clear
+   20  sudo dnf install git -y
+   21  clear
+   22  git --version
+   23  cd /csolano
+   24  git init
+   25  git config --user.name "Cesar Solano"
+   26  git config --user.email "csolano@unab.edu.co"
+   27  git config user.name "Cesar Solano"
+   28  git config user.email "csolano@unab.edu.co"
+   29  clear
+   30  echo "# Taller Fedora Server -$(whoami)" > README.md
+   31  git add README.md
+   32  git commit -m "Commit inicial"
+   33  history > comandos.txt
